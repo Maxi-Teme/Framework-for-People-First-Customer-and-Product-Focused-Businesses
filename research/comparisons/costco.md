@@ -6,7 +6,7 @@
 | Practice IDs | COS-01 to COS-15 |
 | Framework version compared | snapshot of 2026-10-12 (see `../decisions.md`) |
 | Written | 2026-11-23 |
-| Last updated | 2026-11-23 |
+| Last updated | 2026-12-15 |
 | Sources | listed under *Sources* at the end of this file (source numbers in brackets) |
 
 Area codes, fit values and how this file feeds decisions: see `../README.md`.
@@ -85,6 +85,13 @@ Count: 1 match, 6 partial, 7 gap, 1 differs.
 
   [1, 40, 41, 42]
 - **Fit:** partial. A promise was made in public, but there is no rule on how much goes back, and no published figure yet.
+- **Update 2026-12-15 (Q1 FY2027):**
+  - Refunds received: $489M, "more than 90%" of what the company expects [60, 64].
+  - Disclosure: only per-share effects "after partial reinvestment" ($0.15 in Q4 FY26, $0.26 in Q1 FY27) and a margin effect, plus examples of price cuts [60, 61].
+  - Asked for the amount returned to members, the CFO said: "we're not going to get into specific details" [64].
+  - Promise: "the majority" goes back to members, with a net-negative Q2 and no effect after that [64].
+  - Courts: four consumer class actions are pending; one court refused to dismiss [62].
+  - Fit unchanged (partial): the promise to be transparent is kept only in part. Without a published rule or dollar figure, "majority to members" cannot be checked.
 - **Transfer (FD-04):** this is the case Framework Computer handled with a rule set in advance (FRM-03). A windfall should be passed on by a published rule, not by management discretion.
 
 ### COS-07: Monthly sales reports
@@ -163,6 +170,12 @@ Count: 1 match, 6 partial, 7 gap, 1 differs.
 ## 7. Updates
 
 - 2026-11-23: comparison written.
+- 2026-12-15: Q1 FY2027 results and proxy. COS-06 updated. Sources 60–64 added.
+  - Renewal rates up slightly: 92.4 % US/Canada, 90.0 % worldwide [60].
+  - Pay ratio 281:1 for the latest year, or 220:1 against full-time staff only; COS-10 cites the prior year [63].
+  - The markup cap was not mentioned on the call or in the filings, so COS-01/COS-08 are unchanged [60, 64].
+  - No shareholder proposals for the January 2027 annual meeting [63].
+  - The decided topic FD-11 is not reopened. The case supports its reasoning that a rule without proof rests on trust.
 
 ## Sources
 
@@ -228,3 +241,8 @@ Source list from the underlying company study. Numbering matches the brackets ab
 | 57 | Business Insider | Kirkland Signature vs name brands | 2026-01 | press | https://businessinsider.com/costco-kirkland-signature-name-brands-price-analysis-savings-2026-1 |
 | 58 | Yahoo | Costco new member offer | 2026 | press | https://finance.yahoo.com/small-business/articles/costco-member-offer-thats-hard-150700329.html |
 | 59 | Business Insider | Costco rotisserie chicken lawsuit | 2022-06 | press | https://www.businessinsider.com/costco-rotisserie-chicken-lawsuit-accusing-mistreatment-2022-6 |
+| 60 | Costco (SEC 8-K Ex. 99.1) | Q1 FY2027 operating results | 2026-12-10 | primary | https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm |
+| 61 | Costco (SEC 8-K Ex. 99.2) | Q1 FY2027 supplemental information | 2026-12-10 | primary | https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9928-k121026.htm |
+| 62 | Costco (SEC) | Form 10-K FY2026, Note 10 (legal proceedings) | 2026-10-07 | primary | https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm |
+| 63 | Costco (SEC) | DEF 14A proxy statement, 2027 annual meeting | 2026-12-09 | primary | https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm |
+| 64 | TradingKey | Q1 FY2027 earnings call transcript (third-party) | 2026-12-10 | transcript | https://www.tradingkey.com/news/transcripts/262344797- |

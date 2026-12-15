@@ -6,7 +6,7 @@
 | Practice IDs | GIT-01 to GIT-15 |
 | Framework version compared | snapshot of 2026-10-12 (see `../decisions.md`) |
 | Written | 2026-11-23 |
-| Last updated | 2026-11-23 |
+| Last updated | 2026-12-15 |
 | Sources | listed under *Sources* at the end of this file (source numbers in brackets) |
 
 Area codes, fit values and how this file feeds decisions: see `../README.md`.
@@ -107,6 +107,7 @@ Count: 4 match, 5 partial, 4 gap, 2 differs.
   - **2023:** raised Premium from $19 to $29, explained by 400+ features added since 2018, with a $24 price for existing customers for one year [25].
 - **Fit:** partial. The changes were announced and explained with notice, but by value delivered, not by costs.
 - **Transfer:** the transition price for existing customers is worth keeping, like Framework honouring pre-order prices (FRM-03).
+- **Update 2026-12-15:** the AI credits included in each paid seat were cut by a third (Premium 12 → 8, Ultimate 24 → 16 per user per month): for new subscriptions from 19 Nov 2026, for existing ones from 1 Jan 2027 [52]. The company explains it by model costs, which it passes on "in credit pricing … aligning pricing more closely to customer value over time" [51]. This is a de facto price rise for AI usage with a later start date for existing customers, but no transition price is reported, and no published rule says how cost changes reach prices.
 
 ### GIT-09: No cost disclosure
 
@@ -168,6 +169,13 @@ Count: 4 match, 5 partial, 4 gap, 2 differs.
 ## 7. Updates
 
 - 2026-11-23: comparison written.
+- 2026-12-15: news after the Q3 FY27 results (quarter to 31 Oct 2026). Sources 47–53 added.
+  - Revenue grew 20 % after the 2026 job cuts, and guidance was raised. No headcount after the cuts has been published [47, 49].
+  - The stewardship promises (GIT-07) and the 10-Q wording "open-core business model" are unchanged [49, 53].
+  - The values page has redirected to "operating principles" since 30 Oct 2026 (GIT-03) [53].
+  - New: from 2 Dec 2026, code review is no longer "mandatory for every merge request"; some "low-risk changes merge without a human review" [53]. This is a product-quality practice changed in the public handbook, with no published measure of its effect.
+  - Included AI credits were cut; see GIT-08 [51, 52].
+  - Fits the base case: promises to outsiders hold, while internal practices change quietly. The decided topics (FD-10, FD-11) are not reopened by this.
 
 ## Sources
 
@@ -221,3 +229,10 @@ Source list from the underlying company study. Numbering matches the brackets ab
 | 44 | GitLab blog | Pursuing faster time-to-merge for wider community contributions | undated | primary | https://about.gitlab.com/blog/pursuing-faster-time-to-merge-for-wider-community-contributions |
 | 45 | Insider Monkey (via Yahoo) | GitLab seen as potential buyout candidate | 2026-02-06 | press | https://finance.yahoo.com/news/gitlab-gtlb-seen-potential-buyout-053232598.html |
 | 46 | GitLab | What's new / direction | read 2026-11-23 | primary | https://about.gitlab.com/direction/ |
+| 47 | GitLab (SEC 8-K Ex. 99.1) | GitLab reports third quarter fiscal year 2027 financial results | 2026-12-01 | primary | https://www.sec.gov/Archives/edgar/data/0001653482/000162828026076476/gitlab-ex99120261031fy27.htm |
+| 48 | GitLab | Q3 FY27 investor letter | 2026-12-01 | primary | https://s204.q4cdn.com/984476563/files/content_files/GTLB-Q3-FY27-Investor-Letter.pdf |
+| 49 | GitLab (SEC) | Form 10-Q, quarter to 2026-10-31 | 2026-12-02 | primary | https://www.sec.gov/Archives/edgar/data/1653482/000162828026076558/gtlb-20261031.htm |
+| 50 | GitLab (SEC) | Form 8-K: board change | 2026-12-01 | primary | https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gtlb-20261127.htm |
+| 51 | LSEG StreetEvents (on GitLab IR site) | Q3 FY27 earnings call transcript | 2026-12-01 | primary (transcript) | https://s204.q4cdn.com/984476563/files/content_files/3Q27-GTLB-Earnings-Call-Transcripts.pdf |
+| 52 | GitLab | Pricing page | read 2026-12-15 | primary | https://about.gitlab.com/pricing/ |
+| 53 | GitLab | Handbook repository commit history (30 Oct–14 Dec 2026) | read 2026-12-15 | primary | https://gitlab.com/gitlab-com/content-sites/handbook |
