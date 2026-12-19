@@ -214,6 +214,7 @@ Sort order: area, then company (order of the company list in `README.md`), then 
 | EVL-09 | Everlane | Values carried by the founder and the brand story, not by governance | OW | gap | FD-01 | reject? | reject (FD-01) |
 | NKE-11 | Nike | Dual-class control via Swoosh, LLC: Class A elects three-quarters of the board | OW, LT | gap | FD-01 | park? | note only (FD-01) |
 | NKE-13 | Nike | $12.1B of buybacks during the decline, paused in 2025 | OW | gap | FD-01, FD-07 | reject? | reject (FD-07) |
+| NKE-15 | Nike | Dividends kept (~$12B planned FY27–FY31) while revenue falls and jobs are cut; no headcount figure | OW, PE | differs | FD-07, FD-02 |  | to decide |
 | PAT-01 | Patagonia | Steward ownership: voting stock in a purpose trust, non-voting stock in a nonprofit that receives profits | OW | gap | FD-01 | adopt? | adopt (FD-01) |
 | PAT-02 | Patagonia | Family control through the trust; nonprofit can fund politics; onward spending only partly visible | OW, TR | partial | FD-01, FD-03 | adapt? | adapt (FD-01) |
 | PAT-13 | Patagonia | Benefit corporation: purpose written into the legal form | OW | gap | FD-01 | adopt? | adopt (FD-01) |

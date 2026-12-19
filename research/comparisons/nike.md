@@ -3,10 +3,10 @@
 | Field | Value |
 |---|---|
 | Study ID | CS-011 |
-| Practice IDs | NKE-01 to NKE-14 |
+| Practice IDs | NKE-01 to NKE-15 |
 | Framework version compared | snapshot of 2026-10-12 (see `../decisions.md`) |
 | Written | 2026-11-23 |
-| Last updated | 2026-11-23 |
+| Last updated | 2026-12-19 |
 | Sources | listed under *Sources* at the end of this file (source numbers in brackets) |
 
 Area codes, fit values and how this file feeds decisions: see `../README.md`.
@@ -36,9 +36,10 @@ It also shows the limits. Transparency stopped at factory names, and didn't reac
 | NKE-11 | Dual-class control via Swoosh, LLC: Class A elects three-quarters of the board | OW, LT | gap | FD-01 |
 | NKE-12 | Internal survey exposed culture problems; pay adjusted for 10 % of staff; a pay-equity analysis halted | PE, TR | partial | FD-02, FD-03 |
 | NKE-13 | $12.1B of buybacks during the decline, paused in 2025 | OW | gap | FD-01, FD-07 |
+| NKE-15 | Dividends kept (about $2.4B in FY27, about $12B planned for FY27–FY31) while revenue falls and a cost programme cuts jobs; no headcount figure published | OW, PE | differs | FD-07, FD-02 |
 | NKE-14 | Sustainability targets with published results, including misses | EN, TR | partial | FD-06, FD-08 |
 
-Count: 2 match, 5 partial, 3 gap, 4 differs.
+Count: 2 match, 5 partial, 3 gap, 5 differs.
 
 ## 3. Practices in detail
 
@@ -112,6 +113,14 @@ Count: 2 match, 5 partial, 3 gap, 4 differs.
 - **What the company does:** $12.1B of an $18B programme spent by May 2026, paused from Q1 FY26 [27].
 - **Fit:** gap. FD-01 and FD-07, like Boeing (BOE-03).
 
+### NKE-15: Dividends kept during the restructuring
+
+- **What the company does:**
+  - **Plan (November 2026):** about $12B of dividends over FY27–FY31, alongside a cost programme with about $2.5B of run-rate savings and about $1.3B of charges, including severance. Revenue growth is not expected before FY29 [105].
+  - **Q2 FY27 (quarter to 30 November 2026):** revenue down 11 %, net income $543M, dividends about $617M. Full-year guidance of about $2.4B in dividends reaffirmed. No headcount figure for the job cuts [108].
+  - Buybacks remain paused (NKE-13) [108].
+- **Fit:** differs. The framework funds product and people before payouts (principle 4) and rules out involuntary layoffs (principle 1). Here the payout is fixed in advance and the jobs are the adjustable part. The split is public, but the number of jobs cut is not.
+
 ### NKE-14: Sustainability targets and results
 
 - **What the company does:** it published 2025 targets and results, including misses (51 % preferred materials; owned-facility emissions −77 %) [29].
@@ -137,6 +146,7 @@ Count: 2 match, 5 partial, 3 gap, 4 differs.
 ## 7. Updates
 
 - 2026-11-23: comparison written.
+- 2026-12-19: news after the Q2 FY27 results (quarter to 30 Nov 2026). NKE-15 added. Sources 83 and 105 already listed; source 108 added.
 
 ## Sources
 
@@ -217,3 +227,4 @@ Source list from the underlying company study. Numbering matches the brackets ab
 | 103 | Nike (8-K) | 2026 annual meeting results | 2026-09-10 | primary | https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000143/nke-20260908.htm |
 | 105 | Nike | Full Stride Ahead strategy (Investor Day) | 2026-11 | primary | https://investors.nike.com/news-events/press-releases/detail/578/nike-inc-announces-full-stride-ahead-strategy-and-2031-financial-framework-at-investor-day |
 | 107 | Nike | Q2 FY27 earnings date | 2026-11-20 | primary | https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call |
+| 108 | Nike | NIKE, Inc. Reports Fiscal 2027 Second Quarter Results | 2026-12-17 | primary | https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results |
